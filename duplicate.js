@@ -15,3 +15,20 @@ function noDuplicate(arra){
 
 let arr = noDuplicate(name)
 console.log(arr);
+
+
+
+// duplicate number
+
+function du_nmbr(number){
+    let du_nm = [];
+    for(let nm of number){
+        if(du_nm.includes(nm) === false){
+            du_nm.push(nm)
+        }
+    }
+    return du_nm;
+}
+
+let du_nm = du_nmbr(number);
+console.log(du_nm);
